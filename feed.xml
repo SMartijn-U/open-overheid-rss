@@ -7,14 +7,7 @@
     <docs>http://www.rssboard.org/rss-specification</docs>
     <generator>python-feedgen</generator>
     <language>nl</language>
-    <lastBuildDate>Fri, 04 Dec 2026 06:53:40 +0000</lastBuildDate>
-    <item>
-      <title>Agenda ministerraad 16 oktober 2026</title>
-      <link>https://open.overheid.nl/documenten/4aafa638-d49a-4fe5-95f7-dcf62fd91113</link>
-      <description>ministerie van Algemene Zaken</description>
-      <guid isPermaLink="true">https://open.overheid.nl/documenten/4aafa638-d49a-4fe5-95f7-dcf62fd91113</guid>
-      <pubDate>Fri, 20 Nov 2026 15:11:20 +0000</pubDate>
-    </item>
+    <lastBuildDate>Fri, 04 Dec 2026 12:45:30 +0000</lastBuildDate>
     <item>
       <title>Besluitenlijst ministerraad 16 oktober 2026</title>
       <link>https://open.overheid.nl/documenten/d5cfae77-b36b-4add-8a52-00c8faa7d2c4</link>
@@ -147,6 +140,13 @@
       <description>ministerie van Algemene Zaken</description>
       <guid isPermaLink="true">https://open.overheid.nl/documenten/a7f1453c-08c8-4366-a6df-705bc1a0a83c</guid>
       <pubDate>Fri, 27 Nov 2026 17:07:43 +0000</pubDate>
+    </item>
+    <item>
+      <title>Agenda ministerraad 4 december 2026</title>
+      <link>https://open.overheid.nl/documenten/b867938d-a2e0-4883-b224-9cdea4ed3ed5</link>
+      <description>ministerie van Algemene Zaken</description>
+      <guid isPermaLink="true">https://open.overheid.nl/documenten/b867938d-a2e0-4883-b224-9cdea4ed3ed5</guid>
+      <pubDate>Fri, 04 Dec 2026 12:45:30 +0000</pubDate>
     </item>
   </channel>
 </rss>
