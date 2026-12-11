@@ -7,27 +7,13 @@
     <docs>http://www.rssboard.org/rss-specification</docs>
     <generator>python-feedgen</generator>
     <language>nl</language>
-    <lastBuildDate>Fri, 11 Dec 2026 03:22:41 +0000</lastBuildDate>
+    <lastBuildDate>Fri, 11 Dec 2026 16:27:56 +0000</lastBuildDate>
     <item>
       <title>Besluitenlijst ministerraad 30 oktober 2026</title>
       <link>https://open.overheid.nl/documenten/30872f09-ee4d-49e5-955e-405657300758</link>
       <description>ministerie van Algemene Zaken</description>
       <guid isPermaLink="true">https://open.overheid.nl/documenten/30872f09-ee4d-49e5-955e-405657300758</guid>
       <pubDate>Fri, 20 Nov 2026 15:11:22 +0000</pubDate>
-    </item>
-    <item>
-      <title>Agenda rijksministerraad 30 oktober 2026</title>
-      <link>https://open.overheid.nl/documenten/531d86c1-3e6f-4b87-8560-2f283b2143ef</link>
-      <description>ministerie van Algemene Zaken</description>
-      <guid isPermaLink="true">https://open.overheid.nl/documenten/531d86c1-3e6f-4b87-8560-2f283b2143ef</guid>
-      <pubDate>Fri, 20 Nov 2026 15:11:23 +0000</pubDate>
-    </item>
-    <item>
-      <title>Agenda ministerraad 30 oktober 2026</title>
-      <link>https://open.overheid.nl/documenten/5771c90c-203f-4fe7-9f0c-c30edb00f576</link>
-      <description>ministerie van Algemene Zaken</description>
-      <guid isPermaLink="true">https://open.overheid.nl/documenten/5771c90c-203f-4fe7-9f0c-c30edb00f576</guid>
-      <pubDate>Fri, 20 Nov 2026 15:11:24 +0000</pubDate>
     </item>
     <item>
       <title>Besluitenlijst rijksministerraad 30 oktober 2026</title>
@@ -147,6 +133,20 @@
       <description>ministerie van Algemene Zaken</description>
       <guid isPermaLink="true">https://open.overheid.nl/documenten/5120d793-3d04-4b5e-922b-388e91101b99</guid>
       <pubDate>Fri, 04 Dec 2026 14:48:25 +0000</pubDate>
+    </item>
+    <item>
+      <title>Besluitenlijst ministerraad 11 december 2026</title>
+      <link>https://open.overheid.nl/documenten/89a65369-c730-4404-aa60-00a94c00961d</link>
+      <description>ministerie van Algemene Zaken</description>
+      <guid isPermaLink="true">https://open.overheid.nl/documenten/89a65369-c730-4404-aa60-00a94c00961d</guid>
+      <pubDate>Fri, 11 Dec 2026 16:27:56 +0000</pubDate>
+    </item>
+    <item>
+      <title>Agenda ministerraad 11 december 2026</title>
+      <link>https://open.overheid.nl/documenten/8abdab00-01f9-45f1-97cd-4018705c7263</link>
+      <description>ministerie van Algemene Zaken</description>
+      <guid isPermaLink="true">https://open.overheid.nl/documenten/8abdab00-01f9-45f1-97cd-4018705c7263</guid>
+      <pubDate>Fri, 11 Dec 2026 16:27:57 +0000</pubDate>
     </item>
   </channel>
 </rss>
